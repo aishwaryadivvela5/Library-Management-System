@@ -1,35 +1,52 @@
 # 📚 Library Management System
 
-## About the Project
-The Library Management System is a Python-based application developed as part of my Python Full Stack training.
+## Project Overview
+The Library Management System is a console-based application developed using Python. It helps manage basic library operations, including student registration, login authentication, book management, and book borrowing.
 
-The project focuses on managing basic library operations through Python programming.
+This project was developed as part of my Python Full Stack training to gain practical experience in Python programming and application development.
 
 ## Features
-- Add books
-- View book details
-- Issue books
-- Return books
-- Manage library records
+- Student Registration
+- User Login and Authentication
+- Add New Books
+- Display Book Details
+- Borrow Books
+- Maximum Borrowing Limit of 3 Books per User
+- Automatic 14-Day Return Date Calculation
+- Store and Retrieve Data Using JSON Files
 
-## Technology Used
+## Technologies Used
 - Python
+- JSON
 
-## Concepts Applied
-- Variables and Data Types
-- Conditional Statements
-- Loops
-- Functions
-- Object-Oriented Programming (if implemented)
+## Python Concepts Implemented
+- Object-Oriented Programming (Classes and Objects)
+- Functions and Constructors
+- Conditional Statements and Loops
+- Exception Handling
+- File Handling
+- Lists and Dictionaries
+- Date and Time Operations
+
+## Project Structure
+- `main.py` – Main application and program logic
+- `users.json` – Stores student information
+- `books.json` – Stores book information
+- `borrowed.json` – Stores borrowing records
 
 ## How to Run
 1. Install Python.
 2. Clone or download this repository.
 3. Open the project folder in VS Code.
-4. Run the main Python file.
+4. Run the main Python file using:
 
-## Learning Outcome
-This project helped me improve my Python programming skills, logical thinking, and understanding of application development.
+   `python main.py`
+
+## Learning Outcomes
+- Practiced Object-Oriented Programming in Python.
+- Learned to store and retrieve data using JSON files.
+- Improved problem-solving and logical thinking.
+- Gained practical experience in developing a console-based application.
 
 ## Author
 **Aishwarya Divvela**
