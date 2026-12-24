@@ -198,7 +198,7 @@ def borrow_book():
         print(f"isLOggedIN: {isLoggedIn}")
         if not isLoggedIn:
             print("Login first to borrow books ... ")
-        
+            return
         display_books()
         book_id = int(input("enter the book_id : "))
         borrowed_books = 0
