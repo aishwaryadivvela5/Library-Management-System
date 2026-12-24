@@ -64,8 +64,8 @@ def store_user_data(user):
     try:
         with open("users.json", 'r') as f:
             data = json.load(f) # read the data from the file 
-        for user in data:
-            if user['email'] == user.email:
+        for existing_user in data:
+            if existing_user['email'] == user.email:
                 print("User already exists")
                 return
         # append the new data to the existing data 
